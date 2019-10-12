@@ -3,6 +3,7 @@
 ``result, pValues = Mixture (X, Y, cores = 1, iter = 100, nameFile = 'output')``
 
 **Name:** Mixture
+
 **Arguments:**
 * **X:** Pandas DataFrame of signature
 * **Y:** Pandas DataFrame of expression
