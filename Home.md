@@ -5,4 +5,5 @@ In this document we will talk about how implement the MIXTUREpy package into you
 ### Requisites
 - Pandas
 - Xlrd
+- scikit-learn
 
