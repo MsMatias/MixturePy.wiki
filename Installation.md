@@ -19,4 +19,4 @@
 
 1- In the terminal type:
 
-`pip3 install -i https://test.pypi.org/simple/ Mixture`
+`pip3 install -h -i https://test.pypi.org/simple/ Mixture`
