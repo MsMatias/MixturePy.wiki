@@ -22,3 +22,10 @@
 4- After to finish the install enter to the folder when installed MixturePy
 
 5- Run MixturePy.exe
+
+# Running DashApp on repository
+If you want run DashApp interface without install release, you can cloning the repository and change branch to **dash-app**
+
+1- `cd app`
+
+2- run command `python3 app.py`
