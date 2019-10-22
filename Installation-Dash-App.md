@@ -1,8 +1,8 @@
 # Linux OS
 
-1- Execute the following command into the folder where it was downloaded MixturePy-0.5.0.linux-x86_64.tar.gz
+1- Execute the following command into the folder where it was downloaded MixturePy-x.x.x.linux-x86_64.tar.gz
 
-`sudo tar -zxvf MixturePy-0.5.0.linux-x86_64.tar.gz`
+`sudo tar -zxvf MixturePy-x.x.x.linux-x86_64.tar.gz`
 
 2- After executing the command, a folder called **usr** will be created.
 
@@ -13,7 +13,7 @@
 `./server`
 
 # Windows OS
-1- Download **MixturePy-0.6.0-amd64.msi**
+1- Download **MixturePy-x.x.x-amd64.msi**
 
 2- Run this file
 
