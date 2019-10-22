@@ -13,10 +13,4 @@
 
 4- execute 
 
-`pip3 install .`
-
-### By pip install
-
-1- In the terminal type:
-
-`pip3 install --no-deps -i https://test.pypi.org/simple/ Mixture`
+`pip3 install .
