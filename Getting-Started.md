@@ -13,34 +13,9 @@ Before run Mixture or Dash App you need execute the following commands that will
 
 `sudo pip3 install pandas numpy scikit-learn multiprocessing joblib xlrd openpyxl`
 
-4- Create sample program (i.e test.py)
+4- In the repository there is a program that run Mixture. NewManFl.py, run command
 
-```
-import pandas as pd
-import Mixture
-import Mixture.Utils as mut
-
-# Load Data Signature
-# LM22 OR TIL10
-X = mut.loadSignature('LM22')
-
-# Read xlsx expression file
-Y = pd.read_excel('data/NewmanFL.xlsx', sheet_name = 0) 
-
-# Number of cores that will work
-cores = 4
-
-# Number of permutation samples
-iters = 500
-
-# Name the output file xlsx (without format)
-output = 'Result_Newman'
-
-# Run Mixer Function
-if __name__ == '__main__':
-    result, pValues = Mixture.Mixture(X, Y , cores, iters, output)
-```
-
+`python3 NewManFl.py`
 
 5- Into same folder where it is the file that you was make should be data folder with LM22Signature.xlsx
 
