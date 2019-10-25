@@ -12,3 +12,15 @@ Before run Mixture or Dash App you need execute the following commands that will
 3- Installing python packages
 
 `sudo pip3 install pandas numpy scikit-learn multiprocessing joblib xlrd openpyxl`
+
+## Next Step
+
+### Download & Installation Mixture Package
+
+click here
+
+### OR
+
+### Download & Installation Mixture Web App
+
+click here
