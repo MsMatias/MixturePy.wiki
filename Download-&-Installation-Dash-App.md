@@ -1,14 +1,16 @@
 # Linux OS
 
-1- Execute the following command into the folder where it was downloaded MixturePy-x.x.x.linux-x86_64.tar.gz
+1- Download the .tar.gz **click here**
+
+2- Execute the following command into the folder where it was downloaded MixturePy-x.x.x.linux-x86_64.tar.gz
 
 `sudo tar -zxvf MixturePy-x.x.x.linux-x86_64.tar.gz`
 
-2- After executing the command, a folder called **usr** will be created.
+3- After executing the command, a folder called **usr** will be created.
 
 `cd usr/bin`
 
-3- Execute 
+4- Execute 
 
 `./server`
 
