@@ -1,6 +1,6 @@
 # Linux OS
 
-1- Download the .tar.gz **click here**
+1- Download the .tar.gz [**click here**](https://github.com/MsMatias/MixturePy/releases/download/v0.0-beta.7/MixturePy-0.7.0.linux-x86_64.tar.gz)
 
 2- Execute the following command into the folder where it was downloaded MixturePy-0.7.0.linux-x86_64.tar.gz
 
@@ -17,7 +17,7 @@
 4- It will automatically open a new tab in web browser with dash application. If it not happened enter the follow url 127.0.0.1:8082
 
 # Windows OS
-1- Download **MixturePy-0.7.0-amd64.msi**
+1- Download **MixturePy-0.7.0-amd64.msi** [**click here**](https://github.com/MsMatias/MixturePy/releases/download/v0.0-beta.7/MixturePy-0.7.0-amd64.msi)
 
 2- Run this file
 
