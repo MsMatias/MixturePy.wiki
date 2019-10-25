@@ -20,4 +20,4 @@ You can install Mixture Package through pip install
 
 > pip install -i https://test.pypi.org/simple/ Mixture 
 
-### Running Mixture Package click here
+### Running Mixture Package [Click Here](https://github.com/MsMatias/MixturePy/wiki/Running-Mixture-Package)
