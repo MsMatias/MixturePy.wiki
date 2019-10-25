@@ -37,3 +37,5 @@ If you want run DashApp interface without install release, you can cloning the r
 2- run command `python3 app.py`
 
 3- It will automatically open a new tab in web browser with dash application. If it not happened enter the follow url 127.0.0.1:8082
+
+## Next step: Running [Click Here](https://github.com/MsMatias/MixturePy/wiki/Running-DashApp)
