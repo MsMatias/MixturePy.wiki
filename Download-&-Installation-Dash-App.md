@@ -2,9 +2,9 @@
 
 1- Download the .tar.gz **click here**
 
-2- Execute the following command into the folder where it was downloaded MixturePy-x.x.x.linux-x86_64.tar.gz
+2- Execute the following command into the folder where it was downloaded MixturePy-0.7.0.linux-x86_64.tar.gz
 
-`sudo tar -zxvf MixturePy-x.x.x.linux-x86_64.tar.gz`
+`sudo tar -zxvf MixturePy-0.7.0.linux-x86_64.tar.gz`
 
 3- After executing the command, a folder called **usr** will be created.
 
@@ -14,10 +14,10 @@
 
 `./server`
 
-4- It will automatically open a new tab in web browser with dash application. If it not happened enter the follow url 127.0.0.1:8080
+4- It will automatically open a new tab in web browser with dash application. If it not happened enter the follow url 127.0.0.1:8082
 
 # Windows OS
-1- Download **MixturePy-x.x.x-amd64.msi**
+1- Download **MixturePy-0.7.0-amd64.msi**
 
 2- Run this file
 
@@ -27,7 +27,7 @@
 
 5- Run MixturePy.exe
 
-6- It will automatically open a new tab in web browser with dash application. If it not happened enter the follow url 127.0.0.1:8080
+6- It will automatically open a new tab in web browser with dash application. If it not happened enter the follow url 127.0.0.1:8082
 
 # Running DashApp on repository
 If you want run DashApp interface without install release, you can cloning the repository and change branch to **dash-app**
@@ -36,4 +36,4 @@ If you want run DashApp interface without install release, you can cloning the r
 
 2- run command `python3 app.py`
 
-3- It will automatically open a new tab in web browser with dash application. If it not happened enter the follow url 127.0.0.1:8080
+3- It will automatically open a new tab in web browser with dash application. If it not happened enter the follow url 127.0.0.1:8082
