@@ -1,4 +1,4 @@
-### By github repository
+# By github repository
 1- in terminal type: 
 
 `git clone https://github.com/MsMatias/MixturePy.git`
@@ -14,3 +14,10 @@
 4- execute 
 
 `pip3 install .
+
+# By Pypi
+You can install Mixture Package through pip install
+
+> pip install -i https://test.pypi.org/simple/ Mixture 
+
+### Running Mixture Package click here
