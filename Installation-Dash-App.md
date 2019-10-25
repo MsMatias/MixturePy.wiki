@@ -12,6 +12,8 @@
 
 `./server`
 
+4- It will automatically open a new tab in web browser with dash application. If it not happened enter the follow url 127.0.0.1:8080
+
 # Windows OS
 1- Download **MixturePy-x.x.x-amd64.msi**
 
@@ -23,9 +25,13 @@
 
 5- Run MixturePy.exe
 
+6- It will automatically open a new tab in web browser with dash application. If it not happened enter the follow url 127.0.0.1:8080
+
 # Running DashApp on repository
 If you want run DashApp interface without install release, you can cloning the repository and change branch to **dash-app**
 
 1- `cd app`
 
 2- run command `python3 app.py`
+
+3- It will automatically open a new tab in web browser with dash application. If it not happened enter the follow url 127.0.0.1:8080
