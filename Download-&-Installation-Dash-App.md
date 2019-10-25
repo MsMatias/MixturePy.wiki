@@ -34,7 +34,7 @@ If you want run DashApp interface without install release, you can cloning the r
 
 1- `cd app`
 
-2- run command `python3 app.py`
+2- run command `python3 server.py`
 
 3- It will automatically open a new tab in web browser with dash application. If it not happened enter the follow url 127.0.0.1:8082
 
