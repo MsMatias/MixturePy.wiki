@@ -17,10 +17,10 @@ Before run Mixture or Dash App you need execute the following commands that will
 
 ### Download & Installation Mixture Package
 
-click here
+[click here](https://github.com/MsMatias/MixturePy/wiki/Download-&-Installation-Mixture-Package)
 
 ### OR
 
 ### Download & Installation Mixture Web App
 
-click here
+[click here](https://github.com/MsMatias/MixturePy/wiki/Download-&-Installation-Dash-App)
