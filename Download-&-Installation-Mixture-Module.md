@@ -13,11 +13,4 @@
 
 4- execute 
 
-`pip3 install .
-
-# By Pypi
-You can install Mixture Package through pip install
-
-> pip install -i https://test.pypi.org/simple/ Mixture 
-
-### Running Mixture Package [Click Here](https://github.com/MsMatias/MixturePy/wiki/Running-Mixture-Package)
+`pip3 install .`
