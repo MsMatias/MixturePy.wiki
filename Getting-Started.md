@@ -16,7 +16,7 @@ Before run Mixture or Dash App you need execute the following commands that will
 
 ## Next Step
 
-### Download & Installation Mixture Package
+### Download & Installation Mixture (CLI) Command Line Interface
 
 [click here](https://github.com/MsMatias/MixturePy/wiki/Download-&-Installation-Mixture-Package)
 
