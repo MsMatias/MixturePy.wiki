@@ -1,5 +1,12 @@
 # Running DashApp on repository
-If you want run DashApp interface without install release, you can cloning the repository and change branch to **dash-app**
+In first step, you must clone the repository and go to **dash-app** branch.
+Into the command line console type:
+
+`git clone https://github.com/MsMatias/MixturePy.git`
+
+this will clone de repository and your next step is jump to dash-app branch
+
+`git checkout dash-app`
 
 1- Verify that you have the follow dependencies:
  - waitress
