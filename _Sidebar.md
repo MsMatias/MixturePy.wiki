@@ -6,7 +6,7 @@
   * [Understanding the function](https://github.com/MsMatias/MixturePy/wiki/Mixture)
 * Mixture Web App
   * [Download & Install](https://github.com/MsMatias/MixturePy/wiki/Download-&-Installation-Dash-App)
-  * [Running](https://github.com/MsMatias/MixturePy/wiki/Running-DashApp)
+  * [Running](https://github.com/MsMatias/MixturePy/wiki/Knowing-DashApp)
 * Extras
   * [Input & Output format](https://github.com/MsMatias/MixturePy/wiki/Input-&-Output-Mixture)
   * [Reading .rds file by R](https://github.com/MsMatias/MixturePy/wiki/Reading-.rds-file-by-R)
