@@ -1,7 +1,7 @@
 * [Home](https://github.com/MsMatias/MixturePy/wiki)
 * [Getting Started](https://github.com/MsMatias/MixturePy/wiki/Getting-Started)
 * Mixture Package
-  * [Download & Install](https://github.com/MsMatias/MixturePy/wiki/Download-&-Installation-Mixture-Package)
+  * [Download & Install](https://github.com/MsMatias/MixturePy/wiki/Download-&-Installation-Mixture-Module)
   * [Running](https://github.com/MsMatias/MixturePy/wiki/Running-Mixture-Package)
   * [Understanding the function](https://github.com/MsMatias/MixturePy/wiki/Mixture)
 * Mixture Web App
