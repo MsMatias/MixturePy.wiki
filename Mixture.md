@@ -17,7 +17,7 @@ Example:
 
 **Return:**
 * **result:** 
-  * result.Subjects[0].MIXabs[0]: Abosolute DataFrame
+  * result.Subjects[0].MIXabs[0]: Absolute DataFrame
   * result.Subjects[0].MIXprop[0]: Proportions DataFrame
-  * result.Subjects[0].ACCmetrix[0]: Matrics DataFrame
+  * result.Subjects[0].ACCmetrix[0]: Metrics DataFrame
 * **pValues:** pValues DataFrame
